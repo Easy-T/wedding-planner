@@ -11,7 +11,7 @@ export default function Home() {
       <header className="flex justify-between items-center pt-4">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-gray-900">우리들의 웨딩 🎉</h1>
-          <p className="text-sm text-gray-500 mt-1">지훈 & 수아의 결혼 준비</p>
+          <p className="text-sm text-gray-500 mt-1">지상 & 소현의 결혼 준비</p>
         </div>
         <div className="w-12 h-12 bg-rose-100 rounded-full flex items-center justify-center text-rose-500 font-bold shadow-sm">
           D-{dDay}
